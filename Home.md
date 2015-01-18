@@ -1,6 +1,10 @@
+![Image of the IrrigationControl PCB mounted on a BeagleBone Black.](https://cloud.githubusercontent.com/assets/8267265/5792963/e9dcfe3e-9efe-11e4-98b2-ec1824b38dcc.jpg)
+
 Welcome to the IrrigationControl wiki!
 
-![Image of the IrrigationControl PCB mounted on a BeagleBone Black.](https://cloud.githubusercontent.com/assets/8267265/5792963/e9dcfe3e-9efe-11e4-98b2-ec1824b38dcc.jpg)
+If you are interested in building this project yourself, please read the overview of the design on this page, and then reference the [Bill of Materials](https://github.com/tweej/IrrigationControl/wiki/Bill-of-Materials) wiki page for a list of all the necessary components and quantities.
+
+***
 
 This project includes the Eagle design files for a PCB. The PCB houses and connects components that serve as the electrical interface between a logic controller and the electrical equipment that runs my automated garden watering system. The electrical equipment to be controlled includes:
 

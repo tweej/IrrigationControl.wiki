@@ -16,7 +16,7 @@
 * 250 V, SMD SOD-123 diode [MMSD103T1G](http://www.digikey.com/product-detail/en/MMSD103T1G/MMSD103T1GOSCT-ND/1967160) x **1**
 
 * **160 V**, 47 uF, 20mm height, aluminum through-hole capacitor [EEU-ED2C470](http://www.digikey.com/product-detail/en/EEU-ED2C470/P13515-ND/1086740) x **1**  
-Assuming the varistors clamp to 250 V, the worst case voltage at the capacitor is 125 V. Its normal operating voltage is about 40 V.
+Assuming the varistors clamp to 250 V, the worst case voltage at the capacitor is about 125 V. Its normal operating voltage is about 40 V. The 160 V rating is chosen so that the capacitor **will not explode** at 125 V, but if the cap sees this voltage, there is potential for the LED in the optoisolator to fry, which will necessitate the optoisolator being replaced.
 
 * 2 kOhm, **1 W**, SMD 2010 resistor [LTR50UZPF2001](http://www.digikey.com/product-detail/en/LTR50UZPF2001/RHM2KACCT-ND/4055514) x **2**  
 Normal operating power is 0.8 W.
@@ -48,3 +48,6 @@ Normal operating power is 0.8 W.
 * 4-40 steel hex nut [9600](http://www.digikey.com/product-detail/en/9600/KEY1212-ND/2746248) x **4**
 
 * Nylon 3/4" spacer with ID 0.125" [9908-750](http://www.digikey.com/product-detail/en/9908-750/492-1081-ND/586401) x **4**
+
+  
+Cost to source all components (minus the PCB) with no spares from Digikey (not including shipping) as of 2015/01/20: $27.02

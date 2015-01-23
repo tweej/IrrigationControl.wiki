@@ -10,7 +10,7 @@ This project includes the Eagle design files for a PCB. The PCB houses and conne
 
 * Three [3/4" FPT Orbit water valves](https://www.orbitonline.com/products/sprinkler-systems/valves/plastic-valves/automatic-inline/34fpt-auto-inline-valve-without-flow-control)
 * A [Wayne PLS100 water pump](https://www.waynepumps.com/product-selector/lawn-pumps-portable/pls100)
-* A homemade water level sensor constructed of a [reed switch](http://www.digikey.com/product-detail/en/59170-1-S-00-D/HE549CT-ND/1237243), two wine corks, two [ring magnets](http://www.rare-earth-magnets.com/p-31-nsn0615.aspx), two 0.25" x ~12", corrosion resistant, nonmagnetic, [silicon bronze rods](https://www.onlinemetals.com/merchant.cfm?pid=7819&step=4&showunits=inches&id=301&top_cat=850), and a small ziptie.
+* A [homemade water level sensor](https://github.com/tweej/IrrigationControl/wiki/Water-Level-Sensor)
 
 According to coarse measurements with a kill-a-watt, each of the three water valves operates on 50/60Hz 28VAC @ 215 mA. (This agrees with [Orbit's published rating](https://www.orbitonline.com/site_files/manuals/Inline%20Sprinkler%20Valve%20Specification.pdf) of 24 VAC @ 0.19 A) They are each turned on and off independently with their own [_zero-cross_ solid state relay](http://www.digikey.com/product-detail/en/AQH2213/255-1530-5-ND/570668). I obtained the power supply for the solenoids when I bought a ~$20 Orbit Sprinkler Controller (model 27954 - WT2X) from Lowes before I implemented this project.
 

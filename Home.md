@@ -6,7 +6,7 @@ If you are interested in building this project yourself, please read the overvie
 
 ***
 
-This project includes the Eagle design files for a PCB. The PCB houses and connects components that serve as the electrical interface between a logic controller and the electrical equipment that runs my automated garden watering system. The electrical equipment to be controlled includes:
+This project includes the Eagle design files for a PCB. The PCB houses and connects components that serve as the electrical interface between a logic controller and the electrical equipment that runs my automated garden watering system. The electrical equipment to be interfaced with and controlled includes:
 
 * Three [3/4" FPT Orbit water valves](https://www.orbitonline.com/products/sprinkler-systems/valves/plastic-valves/automatic-inline/34fpt-auto-inline-valve-without-flow-control)
 * A [Wayne PLS100 water pump](https://www.waynepumps.com/product-selector/lawn-pumps-portable/pls100)

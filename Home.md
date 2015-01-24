@@ -16,7 +16,7 @@ According to coarse measurements with a kill-a-watt, each of the three water val
 
 The water pump operates on 60Hz 120VAC @ 9.0A according to the sticker on its side, and is turned on and off with a [250VAC, 20A mechanical relay](http://www.digikey.com/product-detail/en/ALF1T05/255-3653-ND/645560), which has one side connected to mains power, and the other to a GFCI outlet installed outdoors near my rain barrels.
 
-As all four of the loads are highly inductive, all four relays are protected from overvoltages due to [inductive kickback](http://lmgtfy.com/?q=inductive+kickback) with one or more varistors.
+As all four of the loads are highly inductive, all four relays are protected from overvoltages due to [inductive kickback](http://lmgtfy.com/?q=inductive+kickback) with one or more varistors. If you would like to learn more about how the relays were selected, visit the [Relay Selection](https://github.com/tweej/IrrigationControl/wiki/Relay-Selection) wiki page.
 
 The PCB also includes a voltage detection circuit for the switched side of the mechanical relay (a [half wave rectifier](http://en.wikipedia.org/wiki/Rectifier#Half-wave_rectification), a 47 uF capacitor, and an [optocoupler](http://www.digikey.com/product-detail/en/LTV-816S/160-1361-5-ND/385831)) This is indented to detect the condition where the mechanical relay is driven to its off state, but voltage is still reaching the switched side of the relay. This can occur due to contact welding inside the relay, due to arcing. The varistors surrounding the pump relay are intended to reduce or eliminate arcing that would cause contact welding.
 
